@@ -42,7 +42,7 @@ public class Main {
                             : "No se pudo agregar.");
                     total = nuevoTotal;
                 }
-                case "2" -> System.out.println("TODO: listar libros");
+                case "2" -> System.out.println(Biblioteca.listar(titulos, autores, disponibles, total));
                 case "3" -> System.out.println("TODO: buscar");
                 case "4" -> System.out.println("TODO: prestar");
                 case "5" -> System.out.println("TODO: devolver");
@@ -50,5 +50,8 @@ public class Main {
                 default -> System.out.println("Opcion no valida.");
             }
         } while (!opcion.equals("0"));
+
+       entrada.close();
+        
     }
 }
